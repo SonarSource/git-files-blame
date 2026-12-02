@@ -50,7 +50,7 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     testImplementation 'org.apache.commons:commons-lang3:3.22.0'
     testImplementation 'org.assertj:assertj-core:3.27.7'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
 
     // The library declares JGit as 'implementation', so it is not exposed transitively to fixtures.
     // SyntheticRepoGenerator builds repos directly through JGit's object-database APIs.
