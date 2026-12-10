@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: SonarSource/mise-action-wrapper@de7d81e8857e26f7070351ca6fea2fa0346e4f51 # 2.2.1
         with:
-          version: 2026.12.2
+          version: 2026.12.3
           persist_github_token: false
       - uses: SonarSource/ci-github-actions/config-gradle@v2
       - run: ./gradlew integrationTest --stacktrace
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: SonarSource/mise-action-wrapper@de7d81e8857e26f7070351ca6fea2fa0346e4f51 # 2.2.1
         with:
-          version: 2026.12.2
+          version: 2026.12.3
           persist_github_token: false
       - uses: SonarSource/ci-github-actions/config-gradle@v2
       - run: ./gradlew integrationTestFullQa --stacktrace
